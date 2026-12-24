@@ -1,0 +1,135 @@
+{
+  "html": {
+    "lang": "en",
+    "title": "Estevam Souza",
+    "description": "Me siga em todas as minhas redes sociais",
+    "favicon": "/favicon.svg"
+  },
+  "background": {
+    "firstColor": "#454281",
+    "secondColor": "#B38AC2"
+  },
+  "header": {
+    "image": "/profile.png",
+    "alt": "O proprietário deste site.",
+    "title": "Estevam Souza",
+    "description": "Backend Engineer | DDD | Python | NodeJs | Clean Architecture | TDD | CI/CD",
+    "textColor": "white"
+  },
+  "socials": [
+    {
+      "network": "GitHub",
+      "username": "estevam5s",
+      "url": "https://github.com/estevam5s"
+    },
+    {
+      "network": "LinkedIn",
+      "username": "estevam",
+      "url": "https://www.linkedin.com/in/estevam-souza"
+    },
+    {
+      "network": "Link",
+      "username": "estevam",
+      "url": "https://profile.indeed.com/p/estevams-2704c7s"
+    },
+    {
+      "network": "Medium",
+      "username": "estevam",
+      "url": "https://medium.com/@estevamsouzalaureth"
+    },
+    {
+      "network": "Mail",
+      "username": "estevamsouza",
+      "url": "mailto:contato@estevamsouza.com.br"
+    },
+    {
+      "network": "Link",
+      "username": "estevam",
+      "url": "https://buymeacoffee.com/estevamsl"
+    }
+  ],
+  "featured": [
+    {
+      "network": "GitHub",
+      "url": "https://github.com/estevam5s",
+      "title": "Vamos nos conectar no Github",
+      "textColor": "#FFF",
+      "backgroundImage": "https://githubuniverse.com/og-image-24.jpg",
+      "backgroundColor": null,
+      "borderRadius": ".75rem"
+    }
+  ],
+  "buttons": [
+    {
+      "network": "LinkedIn",
+      "url": "https://www.linkedin.com/in/estevam-souza",
+      "title": "Siga-me no Linkedin",
+      "textColor": "#FFF",
+      "backgroundColor": "#000",
+      "borderRadius": ".75rem"
+    },
+    {
+      "network": "Mail",
+      "url": "mailto:contato@estevamsouza.com.br",
+      "title": "Entre em contato comigo a qualquer momento",
+      "textColor": "#FFF",
+      "backgroundColor": "#000",
+      "borderRadius": ".75rem"
+    },
+    {
+      "network": "WhatsApp",
+      "url": "https://api.whatsapp.com/send?phone=5548988338777&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es.",
+      "title": "Vamos conversar sobre alguns projetos",
+      "textColor": "#FFF",
+      "backgroundColor": "#000",
+      "borderRadius": ".75rem"
+    },
+    {
+      "network": "Link",
+      "url": "https://blog.estevamsouza.com.br",
+      "title": "Acesse meu blog",
+      "textColor": "#FFF",
+      "backgroundColor": "#000",
+      "borderRadius": ".75rem"
+    },
+    {
+      "network": "Link",
+      "url": "https://precificaweb.estevamsouza.com.br",
+      "title": "Conheca agora meus servicos",
+      "textColor": "#FFF",
+      "backgroundColor": "#000",
+      "borderRadius": ".75rem"
+    },
+    {
+      "network": "Link",
+      "url": "https://carteira-bitcoin.vercel.app",
+      "title": "Donate",
+      "textColor": "#FFF",
+      "backgroundColor": "#000",
+      "borderRadius": ".75rem"
+    },
+    {
+      "network": "Link",
+      "url": "https://www.estevamsouza.com.br/resume",
+      "title": "Minha Stack",
+      "textColor": "#FFF",
+      "backgroundColor": "#000",
+      "borderRadius": ".75rem"
+    }
+  ],
+  "footer": {
+    "copyright": "Acesse agora meu portfolio",
+    "url": "https://estevamsouza.com.br"
+  },
+  "fullPageImage": {
+    "src": "./bitcoin.jpeg",
+    "alt": "Imagem em tamanho grande do Bitcoin",
+    "title": "Bitcoin: Futuro da Tecnologia Financeira",
+    "style": {
+      "width": "100%",
+      "maxHeight": "800px",
+      "objectFit": "cover",
+      "marginTop": "2rem"
+    }
+  }
+}
