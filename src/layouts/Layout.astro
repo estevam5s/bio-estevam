@@ -15,6 +15,15 @@ const { firstColor, secondColor } = background;
     <meta name="generator" content={Astro.generator} />
     <meta name="theme-color" content={`${firstColor}`} />
     <title>{title}</title>
+    <link rel="canonical" href="https://bio-estevam.vercel.app/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://bio-estevam.vercel.app/" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="https://bio-estevam.vercel.app/profile.png" />
+    <meta name="twitter:card" content="summary" />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify({"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://bio-estevam.vercel.app", "inLanguage": "pt-BR", "mainEntity": {"@type": "Person", "name": "Estevam Souza", "url": "https://www.estevamsouza.com.br", "sameAs": ["https://github.com/estevam5s", "https://www.linkedin.com/in/estevam-souza"]}})} />
   </head>
   <body>
     <slot />

@@ -3,6 +3,7 @@ import { footer } from "index.json";
 import Section from "@/components/Section.astro";
 
 const { copyright, url } = footer;
+const documentos = [["termos", "Termos de uso"], ["privacidade", "Privacidade"], ["cookies", "Cookies"], ["lgpd", "LGPD"], ["licenca", "Licença de uso"], ["dados", "Tratamento de dados"], ["retencao", "Retenção e descarte"], ["sla", "SLA"], ["seguranca-informacao", "Segurança da informação"]];
 ---
 
 <Section>
@@ -16,6 +17,9 @@ const { copyright, url } = footer;
     >
       {copyright}
     </a>
+    <nav aria-label="Documentos">
+      {documentos.map(([slug, nome]) => <a href={`/legal/${slug}`}>{nome}</a>)}
+    </nav>
   </footer>
 </Section>
 
@@ -28,8 +32,22 @@ const { copyright, url } = footer;
     gap: 1rem;
   }
 
-  footer a {
-    color: #444;
+  footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.35rem 1.1rem;
+    max-width: 34rem;
+  }
+
+  footer nav a {
+    color: #1d1a3d;
+    font-size: 0.85rem;
+    padding: 0.25rem 0;
+  }
+
+  footer nav a:hover {
+    text-decoration: underline;
   }
 
   .button {
