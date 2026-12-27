@@ -86,7 +86,7 @@
     },
     {
       "network": "Link",
-      "url": "https://blog.estevamsouza.com.br",
+      "url": "https://blog-estevam.vercel.app",
       "title": "Acesse meu blog",
       "textColor": "#FFF",
       "backgroundColor": "#000",
@@ -94,8 +94,8 @@
     },
     {
       "network": "Link",
-      "url": "https://precificaweb.estevamsouza.com.br",
-      "title": "Conheca agora meus servicos",
+      "url": "https://www.estevamsouza.com.br/services",
+      "title": "Conheça meus serviços",
       "textColor": "#FFF",
       "backgroundColor": "#000",
       "borderRadius": ".75rem"
