@@ -3,7 +3,7 @@
     "lang": "pt-BR",
     "title": "Estevam Souza",
     "description": "Me siga em todas as minhas redes sociais",
-    "favicon": "/favicon.svg"
+    "favicon": "/icone.svg"
   },
   "background": {
     "firstColor": "#454281",
@@ -52,10 +52,10 @@
     {
       "network": "GitHub",
       "url": "https://github.com/estevam5s",
-      "title": "Vamos nos conectar no Github",
+      "title": "Vamos nos conectar no GitHub",
       "textColor": "#FFF",
-      "backgroundImage": "https://githubuniverse.com/og-image-24.jpg",
-      "backgroundColor": null,
+      "backgroundImage": null,
+      "backgroundColor": "#24292f",
       "borderRadius": ".75rem"
     }
   ],

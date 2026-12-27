@@ -1,5 +1,6 @@
 ---
-import { html, background } from "index.json";
+import "@fontsource-variable/onest";
+import { html, background } from "../../index.json";
 
 const { lang, title, description, favicon } = html;
 const { firstColor, secondColor } = background;
@@ -12,7 +13,6 @@ const { firstColor, secondColor } = background;
     <meta name="description" content={`${description}`} />
     <meta name="viewport" content="width=device-width" />
     <link rel="icon" type="image/svg+xml" href={`${favicon}`} />
-    <meta name="generator" content={Astro.generator} />
     <meta name="theme-color" content={`${firstColor}`} />
     <title>{title}</title>
     <link rel="canonical" href="https://bio-estevam.vercel.app/" />
@@ -30,10 +30,8 @@ const { firstColor, secondColor } = background;
   </body>
 </html>
 <style is:global define:vars={{ firstColor, secondColor }}>
-  @import url("https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap");
-
   html {
-    font-family: "Onest", sans-serif;
+    font-family: "Onest Variable", sans-serif;
   }
 
   body,
