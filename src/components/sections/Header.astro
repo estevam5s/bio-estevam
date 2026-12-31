@@ -7,7 +7,7 @@ const { title, description, image, alt, textColor } = header;
 
 <Section>
   <div class="container" style={`color: ${textColor};`}>
-    <img src=`${image}` alt=`${alt}` />
+    <div class="foto"><img src=`${image}` alt=`${alt}` /><img class="selo" src="/icone.svg" alt="" width="44" height="44" /></div>
     <h1>{title}</h1>
     <h2>{description}</h2>
   </div>
@@ -31,6 +31,19 @@ const { title, description, image, alt, textColor } = header;
     object-fit: cover;
     width: 128px;
     border-radius: 16px;
+  }
+
+  .foto {
+    position: relative;
+  }
+
+  .foto .selo {
+    position: absolute;
+    right: -14px;
+    bottom: -10px;
+    width: 44px;
+    border-radius: 12px;
+    box-shadow: 0 0 0 4px #4a4688;
   }
 
   .container {
